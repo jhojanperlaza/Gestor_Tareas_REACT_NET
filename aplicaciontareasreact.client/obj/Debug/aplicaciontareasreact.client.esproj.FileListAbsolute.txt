@@ -1,0 +1,1 @@
+C:\Users\Admin\source\repos\AplicacionTareasReact\aplicaciontareasreact.client\obj\Debug\aplicaciontareasreact.client.esproj.CoreCompileInputs.cache
